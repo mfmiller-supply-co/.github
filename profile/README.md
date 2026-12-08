@@ -41,7 +41,9 @@ We build across native Apple platforms, Rust systems, web applications, and loca
 
 | Repository | Stack | What it does |
 | --- | --- | --- |
-| [**sentinel**](https://github.com/mfmiller-supply-co/sentinel) | Rust · TypeScript | Self-hosted single-binary household control plane, camera NVR, Apple HomeKit bridge, and Winamp-style skinnable UI |
+| [**sentinel**](https://github.com/mfmiller-supply-co/sentinel) | Rust · TypeScript | Self-hosted single-binary household control plane, 3D digital twin viewer, camera NVR, Apple HomeKit bridge, and Winamp-style skinnable UI |
+| [**sentinel-studio**](https://github.com/mfmiller-supply-co/sentinel-studio) | Rust · Metal · Swift 6 | Native macOS Metal PBR 3D digital twin studio, declarative AI rigging CLI &amp; MCP server, headless Blender pipeline, and iOS LiDAR Capture companion |
+| [**sentinel-weather-station**](https://github.com/mfmiller-supply-co/sentinel-weather-station) | Python (`build123d`) · KiCad | Modular IEEE 802.3af PoE outdoor weather station for Sentinel — parametric CAD, KiCad PCB, 1:1 drilling templates, BOM &amp; assembly manual |
 | [**mf-miller-supply-co**](https://github.com/mfmiller-supply-co/mf-miller-supply-co) | TypeScript · Rust/WASM | Public studio website (`mfmillersupplyco.com`), canonical content platform, and Rust/WebAssembly interactive lab |
 | [**faro**](https://github.com/mfmiller-supply-co/faro) | Rust | Terminal-first browser debugging workbench for frontend and full-stack development |
 | [**prism**](https://github.com/mfmiller-supply-co/prism) | TypeScript | Keyboard-driven markdown vault reader |
