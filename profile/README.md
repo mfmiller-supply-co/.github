@@ -34,6 +34,7 @@
 | Repository | Stack | What it does |
 | --- | --- | --- |
 | [**sentinel**](https://github.com/mfmiller-supply-co/sentinel) | Rust · TypeScript | Self-hosted single-binary household control plane, 3D digital twin viewer, smart-home hub, camera NVR, and Apple HomeKit bridge |
+| [**mf-miller-supply-co**](https://github.com/mfmiller-supply-co/mf-miller-supply-co) | TypeScript · Rust/WASM | Public studio website (`mfmillersupplyco.com`), canonical content platform, and interactive Rust/WebAssembly lab |
 | [**faro**](https://github.com/mfmiller-supply-co/faro) | Rust | Terminal-first browser debugging workbench for frontend and full-stack development |
 | [**prism**](https://github.com/mfmiller-supply-co/prism) | TypeScript | Keyboard-driven markdown vault reader |
 | [**cli**](https://github.com/mfmiller-supply-co/cli) | Rust | CLI for the NullSlate / M.F. Miller dev tooling ecosystem |
