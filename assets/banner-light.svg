@@ -1,32 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none">
   <defs>
-    <linearGradient id="lightBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f2ead9"/>
-      <stop offset="100%" stop-color="#e7dcc4"/>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf7f0"/>
+      <stop offset="100%" stop-color="#ece7db"/>
     </linearGradient>
-    <linearGradient id="foilL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#a88040" stop-opacity="0.15"/>
-      <stop offset="45%" stop-color="#a88040" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#a88040" stop-opacity="0.15"/>
+    <linearGradient id="brassRuleL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4d35" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#9b6327" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#9b6327" stop-opacity="0.08"/>
     </linearGradient>
+    <pattern id="gridL" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#151815" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
   </defs>
 
-  <rect width="1280" height="320" rx="18" fill="url(#lightBg)"/>
-  <rect x="14" y="14" width="1252" height="292" rx="12" fill="none" stroke="#2a2520" stroke-opacity="0.18" stroke-width="1.4"/>
-  <rect x="20" y="20" width="1240" height="280" rx="9" fill="none" stroke="#a88040" stroke-opacity="0.32" stroke-width="1"/>
+  <rect width="1280" height="320" rx="16" fill="url(#bgLight)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#gridL)"/>
+  <rect x="1" y="1" width="1278" height="318" rx="15" stroke="#151815" stroke-opacity="0.14" stroke-width="1.5"/>
 
-  <!-- Left Heritage Crest Emblem -->
-  <g transform="translate(64, 68)">
-    <rect x="0" y="0" width="184" height="184" rx="20" fill="#2a2520" stroke="#a88040" stroke-width="2.2"/>
-    <rect x="9" y="9" width="166" height="166" rx="13" fill="none" stroke="#dcb46c" stroke-opacity="0.35" stroke-width="1"/>
-    <text x="92" y="105" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" letter-spacing="2" fill="#ece3cf">M<tspan fill="#dcb46c">·</tspan>F<tspan fill="#dcb46c">·</tspan>M</text>
-    <rect x="34" y="124" width="116" height="1.5" fill="#dcb46c" fill-opacity="0.75"/>
-    <text x="92" y="148" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="3.5" fill="#dcb46c">SUPPLY CO</text>
+  <!-- Official Maker's Mark (exact archival paper + Deep Pine + Aged Bronze from favicon.svg) -->
+  <g transform="translate(72, 72)">
+    <rect width="176" height="176" rx="18" fill="#F4F1E8" stroke="#314B3C" stroke-width="6.5"/>
+    <rect x="14" y="14" width="148" height="148" rx="8" stroke="#314B3C" stroke-opacity="0.42" stroke-width="2.2"/>
+    <path d="M46.75 126.5V52.25L88 94.875L129.25 52.25V126.5" stroke="#222720" stroke-width="11.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <line x1="88" y1="94.875" x2="88" y2="129.25" stroke="#222720" stroke-width="8" stroke-linecap="square"/>
+    <circle cx="88" cy="46.75" r="7" fill="#A66C43"/>
   </g>
 
-  <!-- Right Wordmark & Tagline -->
-  <text x="292" y="110" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="13" font-weight="600" letter-spacing="3.5" fill="#8b6630">ONE HAND · TWO TRADES · NULLSLATE &amp; M.F. MILLER</text>
-  <text x="290" y="176" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" letter-spacing="1" fill="#2a2520">M<tspan fill="#a88040">·</tspan>F<tspan fill="#a88040">·</tspan>Miller Supply Co.</text>
-  <rect x="292" y="198" width="840" height="2" fill="url(#foilL)"/>
-  <text x="292" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="19" fill="#2a2520" fill-opacity="0.76">Local-first household software, spatial digital twins, developer tools &amp; heritage craft.</text>
+  <!-- Typography -->
+  <text x="292" y="106" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="13" font-weight="600" letter-spacing="3" fill="#1d4d35">INDEPENDENT SOFTWARE STUDIO · LEHIGH VALLEY, PA</text>
+  <text x="290" y="172" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="56" font-weight="700" letter-spacing="-1.2" fill="#151815">M.F. Miller Supply Co.</text>
+  <rect x="292" y="196" width="760" height="2" fill="url(#brassRuleL)"/>
+  <text x="292" y="234" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="21" font-weight="500" fill="#151815" fill-opacity="0.84">Software for the things that matter.</text>
+  <text x="292" y="264" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="13.5" fill="#434942">Homeberry · Dispersion · Sentinel · Local-first Rust &amp; native Apple systems · mfmillersupplyco.com</text>
 </svg>

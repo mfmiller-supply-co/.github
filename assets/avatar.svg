@@ -1,49 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
   <defs>
-    <radialGradient id="bgGrad" cx="50%" cy="38%" r="72%">
-      <stop offset="0%" stop-color="#221e1a"/>
-      <stop offset="100%" stop-color="#11100f"/>
-    </radialGradient>
-    <linearGradient id="foil" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f0ce8c"/>
-      <stop offset="50%" stop-color="#dcb46c"/>
-      <stop offset="100%" stop-color="#a88040"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d120f"/>
+      <stop offset="55%" stop-color="#080a09"/>
+      <stop offset="100%" stop-color="#111713"/>
     </linearGradient>
-    <linearGradient id="foilH" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#a88040" stop-opacity="0.15"/>
-      <stop offset="50%" stop-color="#dcb46c" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#a88040" stop-opacity="0.15"/>
+    <radialGradient id="pineGlow" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#1b4330" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#080a09" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brassDot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5b473"/>
+      <stop offset="100%" stop-color="#b87e3c"/>
     </linearGradient>
   </defs>
 
-  <!-- Deep Walnut-Obsidian Background -->
-  <rect width="1024" height="1024" fill="url(#bgGrad)"/>
+  <!-- Oiled Charcoal background -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#pineGlow)"/>
 
-  <!-- Double-Ruled Copper Foil Heritage Crest Frame -->
-  <rect x="76" y="76" width="872" height="872" rx="44" fill="none" stroke="url(#foil)" stroke-width="5" stroke-opacity="0.82"/>
-  <rect x="104" y="104" width="816" height="816" rx="30" fill="none" stroke="url(#foil)" stroke-width="1.8" stroke-opacity="0.38"/>
+  <!-- Double-ruled Field Pine stamp frame (scaled from official favicon.svg) -->
+  <rect x="64" y="64" width="896" height="896" rx="72" stroke="#74a988" stroke-opacity="0.72" stroke-width="26"/>
+  <rect x="132" y="132" width="760" height="760" rx="34" stroke="#74a988" stroke-opacity="0.28" stroke-width="11"/>
 
-  <!-- Subtle corner registration marks -->
-  <path d="M138 168 L138 138 L168 138" fill="none" stroke="url(#foil)" stroke-width="2.5" stroke-opacity="0.65"/>
-  <path d="M886 168 L886 138 L856 138" fill="none" stroke="url(#foil)" stroke-width="2.5" stroke-opacity="0.65"/>
-  <path d="M138 856 L138 886 L168 886" fill="none" stroke="url(#foil)" stroke-width="2.5" stroke-opacity="0.65"/>
-  <path d="M886 856 L886 886 L856 886" fill="none" stroke="url(#foil)" stroke-width="2.5" stroke-opacity="0.65"/>
+  <!-- Official Maker's Mark geometric M + center stem -->
+  <path d="M272 736V304L512 552L752 304V736" stroke="#ede9df" stroke-width="64" stroke-linecap="square" stroke-linejoin="miter"/>
+  <line x1="512" y1="552" x2="512" y2="752" stroke="#ede9df" stroke-width="44" stroke-linecap="square"/>
 
-  <!-- Top Eyebrow -->
-  <text x="512" y="295" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="30" font-weight="600" letter-spacing="11" fill="#dcb46c" fill-opacity="0.88">EST · PA</text>
-
-  <!-- Foil Divider Top -->
-  <rect x="272" y="340" width="480" height="2.5" fill="url(#foilH)"/>
-
-  <!-- Main Heritage Serif Monogram: M · F · M -->
-  <text x="512" y="562" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="188" font-weight="700" letter-spacing="8" fill="#ece3cf">M<tspan fill="#dcb46c">·</tspan>F<tspan fill="#dcb46c">·</tspan>M</text>
-
-  <!-- Foil Divider Bottom -->
-  <rect x="272" y="622" width="480" height="2.5" fill="url(#foilH)"/>
-
-  <!-- Supply Co. Sub-Wordmark -->
-  <text x="512" y="704" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="400" letter-spacing="14" fill="#ece3cf" fill-opacity="0.92">SUPPLY CO.</text>
-
-  <!-- Bottom Technical Accent Dot -->
-  <circle cx="512" cy="790" r="8" fill="#7fa87c" fill-opacity="0.9"/>
+  <!-- Stamped Brass crown rivet -->
+  <circle cx="512" cy="272" r="40" fill="url(#brassDot)"/>
 </svg>
