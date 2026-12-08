@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://mfmillersupplyco.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mfmiller-supply-co/.github/main/assets/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mfmiller-supply-co/.github/main/assets/banner-light.svg" />
-      <img alt="M.F. Miller Supply Co. — Software for the things that matter." src="https://raw.githubusercontent.com/mfmiller-supply-co/.github/main/assets/banner-light.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mfmiller-supply-co/.github/main/assets/banner-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mfmiller-supply-co/.github/main/assets/banner-light.svg?v=2" />
+      <img alt="M.F. Miller Supply Co. — Software for the things that matter." src="https://raw.githubusercontent.com/mfmiller-supply-co/.github/main/assets/banner-light.svg?v=2" width="100%" />
     </picture>
   </a>
 
