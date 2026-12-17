@@ -9,51 +9,61 @@
 
   <p>
     <strong>Software for the things that matter.</strong><br />
-    An independent software studio in the Lehigh Valley, Pennsylvania building thoughtful, enduring tools for everyday life.
+    An independent software studio in the Lehigh Valley, Pennsylvania building calm, durable tools across Rust, Swift, and TypeScript.
   </p>
 
   <p>
     <a href="https://mfmillersupplyco.com">Website</a>
     &nbsp;·&nbsp;
-    <a href="https://mfmillersupplyco.com/products">Products</a>
+    <a href="https://mfmillersupplyco.com/field-notes">Field Notes</a>
     &nbsp;·&nbsp;
-    <a href="https://mfmillersupplyco.com/open-works">Open Works</a>
+    <a href="https://mfmillersupplyco.com/brand">Brand &amp; Design System</a>
     &nbsp;·&nbsp;
-    <a href="https://mfmillersupplyco.com/lab">WASM Lab</a>
+    <a href="https://mfmillersupplyco.com/preferences.txt">Engineering Spec</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/mfmiller-supply-co/.github/blob/main/SECURITY.md">Security</a>
+    <a href="https://status.mfmillersupplyco.com">Status</a>
   </p>
 </div>
 
 ---
 
-### Products & Ecosystem
+### How We Build
 
-We build across native Apple platforms, Rust systems, web applications, and local-first household infrastructure—without mandatory cloud lock-in.
+- **Local-first ownership** — Offline operation, open file formats, SQLite storage, and self-hostable infrastructure before introducing servers.
+- **Zero trackers or cookies** — No third-party analytics, ad pixels, tracking scripts, or mandatory account walls.
+- **Rust, Swift, and TypeScript craft** — Native Apple interfaces, single-binary Rust services, WebAssembly modules, and lean web frontends.
+- **Deterministic engineering specs** — Explicit, public-safe standards for architecture, accessibility, visual tokens, and verification ([`preferences.txt`](https://mfmillersupplyco.com/preferences.txt)).
 
-| Product | Organization | Overview |
+### Products
+
+| Product | URL | Overview |
 | --- | --- | --- |
-| [**Sentinel**](https://mfmillersupplyco.com/products/sentinel) | [`mfmiller-supply-co/sentinel`](https://github.com/mfmiller-supply-co/sentinel) | Self-hosted, single-binary Rust + React household control plane, local smart-home hub, zero-transcode camera NVR, Apple HomeKit bridge, and 3D digital twin viewer (`Apache-2.0`) |
-| [**Homeberry**](https://mfmillersupplyco.com/products/homeberry) | [`homeberry-app`](https://github.com/homeberry-app) | Offline-first, end-to-end encrypted native Apple workspace for household planning, shared family spaces, and self-hosted Rust Hub &amp; blind TLS 1.3 relay |
-| [**Dispersion**](https://mfmillersupplyco.com/products/dispersion) | [`dispersion-app`](https://github.com/dispersion-app) | Probability-first golf companion with bivariate shot dispersion analytics, tactical aim optimization, Pro LiDAR green slope scanning, and open course atlas specs |
+| **Homeberry** | [`homeberry.app`](https://homeberry.app) | Offline-first native Apple workspace for household planning, shared family pages, recipes, and documents with local SQLite ownership and optional end-to-end encrypted sync. |
+| **Dispersion** | [`dispersion.mfmillersupplyco.com`](https://dispersion.mfmillersupplyco.com) | Offline golf GPS and probability-first caddie using bivariate Gaussian shot dispersion, course geometry, and open math specifications. |
+| **Sentinel** | [`mfmiller-supply-co/sentinel`](https://github.com/mfmiller-supply-co/sentinel) | Self-hosted, single-binary Rust and React household control plane with local smart-home automation, camera NVR viewer, Apple HomeKit bridge, and 3D digital twin viewer (`Apache-2.0`). |
 
-### Public Repositories in `mfmiller-supply-co`
+### Public Open Works & Tooling
 
-| Repository | Stack | What it does |
-| --- | --- | --- |
-| [**sentinel**](https://github.com/mfmiller-supply-co/sentinel) | Rust · TypeScript | Self-hosted single-binary household control plane, 3D digital twin viewer, camera NVR, Apple HomeKit bridge, and Winamp-style skinnable UI |
-| [**sentinel-studio**](https://github.com/mfmiller-supply-co/sentinel-studio) | Rust · Metal · Swift 6 | Native macOS Metal PBR 3D digital twin studio, declarative AI rigging CLI &amp; MCP server, headless Blender pipeline, and iOS LiDAR Capture companion |
-| [**sentinel-weather-station**](https://github.com/mfmiller-supply-co/sentinel-weather-station) | Python (`build123d`) · KiCad | Modular IEEE 802.3af PoE outdoor weather station for Sentinel — parametric CAD, KiCad PCB, 1:1 drilling templates, BOM &amp; assembly manual |
-| [**mf-miller-supply-co**](https://github.com/mfmiller-supply-co/mf-miller-supply-co) | TypeScript · Rust/WASM | Public studio website (`mfmillersupplyco.com`), canonical content platform, and Rust/WebAssembly interactive lab |
-| [**faro**](https://github.com/mfmiller-supply-co/faro) | Rust | Terminal-first browser debugging workbench for frontend and full-stack development |
-| [**prism**](https://github.com/mfmiller-supply-co/prism) | TypeScript | Keyboard-driven markdown vault reader |
-| [**cli**](https://github.com/mfmiller-supply-co/cli) | Rust | Developer CLI for the M.F. Miller Supply Co. tooling ecosystem |
-| [**dev-tools**](https://github.com/mfmiller-supply-co/dev-tools) | TypeScript | Shared developer tooling and utilities |
-| [**app-template**](https://github.com/mfmiller-supply-co/app-template) | TypeScript | Starter template for new applications |
-| [**lib-template**](https://github.com/mfmiller-supply-co/lib-template) | TypeScript | Starter template for new libraries |
+| Repository | Stack | License | Description |
+| --- | --- | :---: | --- |
+| [**faro**](https://github.com/mfmiller-supply-co/faro) | Rust | `MIT` | Terminal-first browser debugging workbench for frontend and full-stack development. |
+| [**sentinel**](https://github.com/mfmiller-supply-co/sentinel) | Rust · TypeScript | `Apache-2.0` | Self-hosted single-binary household control plane, smart-home hub, camera NVR viewer, Apple HomeKit bridge, and skinnable UI. |
+| [**sentinel-studio**](https://github.com/mfmiller-supply-co/sentinel-studio) | Rust · Metal · Swift | `Apache-2.0` | Native macOS Metal PBR 3D digital twin studio, declarative AI rigging CLI &amp; MCP server, and iOS LiDAR Capture companion for Sentinel. |
+| [**sentinel-weather-station**](https://github.com/mfmiller-supply-co/sentinel-weather-station) | Python (`build123d`) · KiCad | `Apache-2.0` | Modular IEEE 802.3af PoE outdoor weather station for Sentinel — parametric CAD, KiCad PCB, drawings, assembly manual, and renders. |
+| [**prism**](https://github.com/mfmiller-supply-co/prism) | TypeScript | `MIT` | Keyboard-driven markdown vault reader. |
+| [**cli**](https://github.com/mfmiller-supply-co/cli) | Rust | — | Developer CLI for the M.F. Miller Supply Co. tooling ecosystem. |
+| [**dev-tools**](https://github.com/mfmiller-supply-co/dev-tools) | TypeScript | — | Shared developer tooling and utilities for M.F. Miller Supply Co. |
+| [**app-template**](https://github.com/mfmiller-supply-co/app-template) | TypeScript | — | Application starter template for M.F. Miller Supply Co. |
+| [**lib-template**](https://github.com/mfmiller-supply-co/lib-template) | TypeScript | — | TypeScript library starter template for M.F. Miller Supply Co. |
+| [**mf-miller-supply-co**](https://github.com/mfmiller-supply-co/mf-miller-supply-co) | TypeScript · Rust/WASM | `MIT` | Public studio website (`mfmillersupplyco.com`), canonical content platform, and Rust/WebAssembly interactive lab. |
 
-### Principles
+### Studio Links
 
-- **Independent by design** — Calm, durable tools built to serve the people who use them, not SaaS retention loops.
-- **Local-first ownership** — Offline reliability, open formats, and self-hostable infrastructure without mandatory vendor clouds.
-- **Native craft & operational restraint** — Rust systems, native Apple experiences, single-binary deployments, and zero bloat.
+- **Website:** [mfmillersupplyco.com](https://mfmillersupplyco.com)
+- **Field Notes:** [mfmillersupplyco.com/field-notes](https://mfmillersupplyco.com/field-notes)
+- **Brand &amp; Design System:** [mfmillersupplyco.com/brand](https://mfmillersupplyco.com/brand)
+- **Engineering Spec:** [mfmillersupplyco.com/preferences.txt](https://mfmillersupplyco.com/preferences.txt)
+- **Live Service Status:** [status.mfmillersupplyco.com](https://status.mfmillersupplyco.com)
+- **Support:** [mfmillersupplyco.com/support](https://mfmillersupplyco.com/support)
+- **Security Policy:** [SECURITY.md](https://github.com/mfmiller-supply-co/.github/blob/main/SECURITY.md)
+- **Contact:** [hello@mfmillersupplyco.com](mailto:hello@mfmillersupplyco.com)
